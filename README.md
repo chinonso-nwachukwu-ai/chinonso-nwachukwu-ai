@@ -1,16 +1,26 @@
-## Hi there 👋
+# Chinonso Nwachukwu
 
-<!--
-**chinonso-nwachukwu-ai/chinonso-nwachukwu-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Support Specialist based in Lisbon, with a background in law, data protection, compliance and AI regulation.
 
-Here are some ideas to get you started:
+I use this GitHub to share practical sample projects on data protection and responsible AI. These are portfolio samples using fictional scenarios, not client work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- GDPR and data protection operations
+- DSAR handling and disclosure review
+- Records of Processing Activities (RoPA)
+- Data Protection Impact Assessments (DPIA)
+- AI impact assessments and responsible AI governance
+- Privacy-safe AI and SaaS support workflows
+
+## Credentials
+
+- CIPP/E
+- ISO/IEC 27701 Lead Auditor
+- LL.M. in Law and Technology, NOVA School of Law (in progress)
+- LL.B. and Nigerian Law School qualifying certificate
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/chinonso-nwachukwu-ai/
+- Location: Odivelas, Lisbon, Portugal
